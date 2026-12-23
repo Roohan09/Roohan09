@@ -12,8 +12,7 @@ I build practical machine learning and LLM-powered applications, with an interes
 | --- | --- | --- |
 | [Insurance Policy Q&A](https://github.com/Roohan09/policy-qa-with-review) | Answers motor insurance policy questions with cited responses and routes unanswered in-scope queries to a human review queue. | Python, Gemini API, SQLite |
 | [Retinal OCT Analyzer](https://github.com/Roohan09/Project_Retinol) | Classifies retinal OCT images using deep learning. | Python, PyTorch, ResNet18 |
-| [Job Tailor Agent](https://github.com/Roohan09/job-tailor-agent) | Python project exploring AI-assisted job application workflows. | Python |
-| [Heart Disease Prediction](https://github.com/Roohan09/Heart-disease-detection-) | Explores supervised machine learning for heart disease classification. | Python, scikit-learn |
+| [Job Tailor Agent](https://github.com/Roohan09/job-tailor-agent) · [Demo](https://job-tailor.streamlit.app) | Extracts job details, scores resume fit, tailors application documents, and tracks status. | Python, Gemini API, Streamlit, SQLite |
 
 ## Technical toolkit
 
